@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  /* Base colors */
+  --color-base-cream: #FEFAF1;
+  --color-base-paper: #F5EEDD;
+  --color-base-warmHighlight: #F8E4C1;
+  --color-base-ink: #47112A;
+  --color-base-inkMuted: #794F5D;
+  --color-base-raspberry: #E93D5C;
+  --color-base-berryDeep: #A31738;
+  --color-base-blush: #FB8081;
+  --color-base-petal: #DBB2B7;
+  --color-base-fog: #A1878B;
+  --color-base-shadowInk: rgba(71, 17, 42, 0.35);
+  --color-base-shadowInkSoft: rgba(71, 17, 42, 0.18);
+  --color-base-brandGlow: rgba(233, 61, 92, 0.15);
+
+  /* Semantic colors */
+  --color-semantic-bg: var(--color-base-cream);
+  --color-semantic-surface: var(--color-base-paper);
+  --color-semantic-surfaceAlt: var(--color-base-warmHighlight);
+  --color-semantic-text: var(--color-base-ink);
+  --color-semantic-textMuted: var(--color-base-inkMuted);
+  --color-semantic-outline: var(--color-base-ink);
+  --color-semantic-brand: var(--color-base-raspberry);
+  --color-semantic-brandStrong: var(--color-base-berryDeep);
+  --color-semantic-accent: var(--color-base-blush);
+  --color-semantic-flowerPetal: var(--color-base-petal);
+  --color-semantic-fog: var(--color-base-fog);
+
+  /* Radius */
+  --radius-base-sm: 12px;
+  --radius-base-md: 16px;
+  --radius-base-lg: 22px;
+  --radius-base-xl: 28px;
+  --radius-base-pill: 999px;
+
+  /* Border */
+  --border-base-thin: 2px;
+  --border-base-thick: 3px;
+
+  /* Space */
+  --space-base-xs: 4px;
+  --space-base-sm: 8px;
+  --space-base-md: 12px;
+  --space-base-lg: 16px;
+  --space-base-xl: 24px;
+  --space-base-xxl: 32px;
+
+  /* Shadows */
+  --shadow-semantic-card: 0 4px 0 var(--color-base-shadowInk);
+  --shadow-semantic-cardSoft: 0 10px 0 var(--color-base-shadowInkSoft);
+  --shadow-semantic-focus: 0 0 0 6px var(--color-base-brandGlow);
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-color: var(--color-semantic-outline);
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-semantic-bg);
+  color: var(--color-semantic-text);
+  font-family: var(--font-body, system-ui, -apple-system, BlinkMacSystemFont, "Inter",
+      sans-serif);
+}
+
+.font-heading {
+  font-family: var(--font-heading, system-ui, -apple-system, BlinkMacSystemFont, "Baloo 2",
+      system-ui);
+}
+
+.font-body {
+  font-family: var(--font-body, system-ui, -apple-system, BlinkMacSystemFont, "Inter",
+      sans-serif);
+}
+
+.paper-surface {
+  background-color: var(--color-semantic-surface);
+  border-radius: var(--radius-base-lg);
+  box-shadow: var(--shadow-semantic-card);
+}
+
